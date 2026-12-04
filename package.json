@@ -31,7 +31,7 @@
     "@stoplight/spectral-ruleset-migrator": "^1.11.1",
     "@stoplight/spectral-rulesets": "^1.21.3",
     "ajv": "^8.6.2",
-    "eslint": "^8.57.0",
+    "eslint": "^10.16.0",
     "eslint-config-airbnb-base": "^15.0.0",
     "eslint-config-prettier": "^9.1.0",
     "eslint-plugin-import": "^2.23.4",
