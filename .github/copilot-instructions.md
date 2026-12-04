@@ -53,6 +53,8 @@ Each AEP ruleset file (`aep/XXXX.yaml`) contains:
 - **Functions** - Custom functions specific to that AEP (if needed)
 - **Rules** - Individual validation rules with format
   `aep-{number}-{description}` listed alphabetically by rule name
+- **Documentation** - Rules in `docs/*.md` MUST also be listed in alphabetical
+  order by rule name, matching the order in the corresponding rule file
 
 ### Test Organization
 
@@ -69,7 +71,8 @@ Each test uses the `linterForRule` utility to test specific rules in isolation.
 ### Rule Naming and Severity
 
 - Rules MUST be prefixed with `aep-` and listed alphabetically in
-  `spectral.yaml`
+  `spectral.yaml`, in the rule files (`aep/*.yaml`), and in the documentation
+  files (`docs/*.md`)
 - Custom function names MUST match the rule name minus the `aep-` prefix
 - Functions declared in a file's `functions:` list MUST be used by at least one
   rule in that same file (no unused function declarations)
