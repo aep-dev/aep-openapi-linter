@@ -25,7 +25,7 @@
     "url": "https://github.com/aep-dev/aep-openapi-linter"
   },
   "devDependencies": {
-    "@jest/globals": "^29.7.0",
+    "@jest/globals": "^30.5.2",
     "@stoplight/spectral-core": "^1.20.0",
     "@stoplight/spectral-parsers": "^1.0.5",
     "@stoplight/spectral-ruleset-migrator": "^1.11.1",
