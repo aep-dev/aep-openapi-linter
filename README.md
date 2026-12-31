@@ -1,3 +1,9 @@
+> _DEPRECATED_: This repository is deprecated and has moved to
+> [aep-dev/aep-monorepo](https://github.com/aep-dev/aep-monorepo).
+>
+> Active development for `aep-openapi-linter` now lives in
+> [aep-dev/aep-monorepo/aep-openapi-linter](https://github.com/aep-dev/aep-monorepo/tree/main/aep-openapi-linter).
+
 # aep-openapi-linter
 
 Linter for OpenAPI definitions to check compliance to [AEPs].
